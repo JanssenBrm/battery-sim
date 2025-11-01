@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@plugin './hero.ts';
+/* Note: You may need to change the path to fit your project structure */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+
+body {
+  @apply bg-neutral-50;
+}
+
+h1 {
+  @apply text-3xl font-bold mb-5
+}
+
+h3 {
+  @apply text-xl font-bold mb-2
+}
+
+h4 {
+  @apply text-medium font-bold mb-2
+}
